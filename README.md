@@ -1,6 +1,6 @@
 # Data Analyst Portfolio
 
-Welcome to my data analytics portfolio. This repository showcases three end-to-end beginner projects built with **Excel**, **SQL**, and **Python**, focused on turning raw business data into clear, actionable insights.
+Welcome to my data analytics portfolio. This repository showcases three end-to-end projects built with **Excel**, **SQL**, and **Python**, focused on turning raw business data into clear, actionable insights.
 
 ## Projects at a Glance
 
